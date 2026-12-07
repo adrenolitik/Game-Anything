@@ -1,6 +1,6 @@
 <div align="center">
 
-English · [简体中文](README_zh.md)
+English · [简体中文](README_zh.md) · [Русский](README_ru.md)
 
 <img src="assets/readme/avatar.webp" width="96" height="96" alt="Game-Anything logo">
 
